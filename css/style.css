@@ -573,6 +573,9 @@ body.no-scroll{ overflow: hidden; }
 @media (min-width: 1025px){ .team-card{ flex-basis: calc(33.333% - 16px); } }
 
 .carousel__nav{ display: flex; justify-content: center; gap: 14px; margin-top: 32px; }
+/* Todos os slides cabem na tela: centraliza e esconde as setas */
+.carousel.is-static .carousel__track{ justify-content: center; }
+.carousel.is-static .carousel__nav{ display: none; }
 .carousel__arrow{
   width: 46px; height: 46px; border-radius: 50%;
   border: 1.5px solid #DCD6CC;

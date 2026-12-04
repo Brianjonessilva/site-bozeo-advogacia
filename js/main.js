@@ -228,6 +228,7 @@
       track.style.transform = 'translateX(-' + offset + 'px)';
       prevBtn.disabled = index <= 0;
       nextBtn.disabled = index >= maxIndex();
+      root.classList.toggle('is-static', maxIndex() === 0);
     }
 
     prevBtn.addEventListener('click', function () { index = Math.max(0, index - 1); update(); });
@@ -293,15 +294,6 @@
         '<p>É pós-graduando em Direito Tributário e Processo e Direito Civil e pós-graduando em Direito Empresarial pela PUC-RS, além de aluno do IBRADIM – Instituto Brasileiro de Direito Imobiliário. Tem uma vasta experiência empreendendo, o que permite ter uma visão mais resoluta para problemas, bem como uma capacidade de negociação e solução mais rápida de conflito.</p>' +
         '<p>Está à frente da Bózeo Advocacia e atua com profundidade em Direito Imobiliário, Cível, Família e Sucessões, Tributário e Empresarial.</p>'
     },
-    ingrid: {
-      name: 'Ingrid Fonseca',
-      role: 'Empresarial, Cível e Tributário',
-      photo: 'img/ingrid.webp',
-      html:
-        '<p>Começou sua trajetória profissional na área contábil há 7 anos, atuando diretamente com legalização e estruturação de empresas, experiência que proporcionou uma compreensão prática da realidade empresarial e dos desafios enfrentados por empreendedores.</p>' +
-        '<p>Pós-graduada em Direito Civil e Processo Civil, e atualmente cursa especialização em Direito Empresarial pela Fundação Getulio Vargas (FGV).</p>' +
-        '<p>Acredita que o Direito deve ser uma ferramenta para solucionar problemas e gerar segurança, permitindo que pessoas e empresas tomem decisões com mais tranquilidade e previsibilidade.</p>'
-    },
     juliana: {
       name: 'Juliana Miranda',
       role: 'Direito Médico e Trabalhista',
@@ -309,19 +301,6 @@
       html:
         '<p>Advogada especialista em Direito Médico, com sólida experiência em Direito da Saúde e Direito do Trabalho. Iniciou sua trajetória jurídica ainda na graduação, com experiências em dois escritórios de advocacia e na Procuradoria Geral do Estado do Rio de Janeiro (PGERJ).</p>' +
         '<p>Desenvolveu ampla experiência em Direito do Trabalho, especialmente como correspondente jurídica de empresas, participando de inúmeras audiências e atuando em demandas consultivas e contenciosas. Na área de Direito da Saúde, atua na defesa dos direitos de pacientes e beneficiários de planos de saúde.</p>'
-    },
-    amanda: {
-      name: 'Amanda Figueira',
-      role: 'Previdenciário e Família',
-      photo: 'img/amanda.webp',
-      html:
-        '<p>Dra. Amanda Figueira conta com uma trajetória construída a partir da experiência prática e do constante aperfeiçoamento técnico, atuando com especial dedicação ao <strong>Direito Previdenciário</strong>, unindo conhecimento jurídico, análise estratégica e olhar individualizado para cada caso.</p>' +
-        '<p>Sua formação prática inclui <strong>dois anos de estágio na Vara de Família e Sucessões de Macaé</strong>, período em que desenvolveu sólida vivência com demandas relacionadas às relações familiares, sucessórias e às particularidades do atendimento jurídico ao cliente.</p>' +
-        '<p>Posteriormente, ampliou sua experiência no âmbito federal, com <strong>um ano de atuação na Justiça Federal</strong>, adquirindo contato direto com demandas previdenciárias e com a dinâmica dos processos e procedimentos que envolvem o sistema de seguridade social.</p>' +
-        '<p>Atualmente, é <strong>pós-graduanda em Direito Previdenciário e Direito do Consumidor</strong>, mantendo formação contínua e aprofundamento técnico nas áreas em que atua.</p>' +
-        '<p>No <strong>Direito Previdenciário</strong>, sua experiência concentra-se especialmente na análise de CNIS, identificação de vínculos e períodos contributivos, conferência do histórico previdenciário, elaboração e acompanhamento de pedidos administrativos perante o INSS e planejamento previdenciário.</p>' +
-        '<p>Mais do que analisar documentos, busca compreender a trajetória de cada segurado para identificar oportunidades, corrigir inconsistências e construir, de forma estratégica, o caminho mais seguro para a obtenção do benefício adequado.</p>' +
-        '<p><strong>Precisão técnica, estratégia e atendimento individualizado são os pilares de sua atuação.</strong></p>'
     }
   };
 

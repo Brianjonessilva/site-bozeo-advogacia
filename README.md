@@ -37,7 +37,7 @@ opção 3/
 
 - **Identidade**: nome, tagline ("Advocacia em todas as áreas. Profundidade em direito imobiliário."), descrição, OAB/RJ 244.018.
 - **Logo**: arquivos reais extraídos de `Bozeo advogacia/LOGO - BOZEO/` (pasta na área de trabalho), convertidos para `.webp` em `img/logo/`. O header troca automaticamente entre a versão branca (sobre o hero escuro) e a colorida (ao rolar a página).
-- **Equipe** (seção "Nossos advogados" + modal "Ler biografia"): Rômulo Bózeo, Ingrid Fonseca, Juliana Miranda e Amanda Figueira — fotos reais com fundo removido (via `rembg`) e recortadas em 3:4, e biografias reais revisadas a partir do arquivo `Quem sou!.txt` fornecido.
+- **Equipe** (seção "Nossos advogados" + modal "Ler biografia"): Rômulo Bózeo e Juliana Miranda (Ingrid Fonseca e Amanda Figueira saíram do escritório em 2026-12 e foram removidas) — fotos reais com fundo removido (via `rembg`) e recortadas em 3:4, e biografias reais revisadas a partir do arquivo `Quem sou!.txt` fornecido.
 - **Cultura** ("Nossos valores" + citação): propósito, história e os 6 valores vêm do `Deck de Cultura da Bózeo Advocacia`.
 - **Contato**: endereço, telefone/WhatsApp, e-mail, Instagram e horário reais (confirmados no projeto Next.js original, `bozeo-advocacia/src/lib/site.ts`).
 - **Áreas de atuação**: as 8 áreas reais confirmadas pelo escritório (Imobiliário como carro-chefe + Cível, Família, Trabalhista, Previdenciário, Tributário, Empresarial e Saúde).
